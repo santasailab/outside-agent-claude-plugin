@@ -1,0 +1,17 @@
+{
+  "name": "outside-agent",
+  "owner": {
+    "name": "Outside Agent",
+    "email": "illya@outsideagent.ai"
+  },
+  "description": "Build, configure, and publish Outside Agent consumer agents from Claude Code.",
+  "plugins": [
+    {
+      "name": "outside-agent",
+      "source": "./plugins/outside-agent",
+      "description": "Build, configure, and publish Outside Agent consumer agents (SMS, voice, web) directly from Claude Code via the Outside Agent creator MCP.",
+      "category": "productivity",
+      "keywords": ["ai-agent", "agent-builder", "no-code", "mcp", "outside-agent"]
+    }
+  ]
+}

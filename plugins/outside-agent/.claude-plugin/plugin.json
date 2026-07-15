@@ -1,0 +1,14 @@
+{
+  "name": "outside-agent",
+  "description": "Build, configure, and publish Outside Agent consumer agents directly from your coding agent. Composes the whole agent config, seeds its knowledge base, runs safety review, and publishes to SMS, voice, and web.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Outside Agent",
+    "email": "illya@outsideagent.ai"
+  },
+  "homepage": "https://outsideagent.ai",
+  "repository": "https://github.com/santasailab/outside-agent-claude-plugin",
+  "license": "UNLICENSED",
+  "keywords": ["ai-agent", "agent-builder", "no-code", "mcp", "outside-agent"],
+  "mcpServers": "./.mcp.json"
+}
